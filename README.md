@@ -228,3 +228,16 @@ make clean                  # = docker compose down -v (borra también los datos
 | 5. SOC: detección y alerting  | `docs/05-soc-alerting.md` |
 | 6. Guía paso a paso para capturas | `docs/06-guia-capturas.md` |
 | 7. Reto CTF: SQLi→LFI→Upload→RCE→Flag | `docs/07-ctf-rce-chain.md` |
+
+## Maintenance and review record / Registro de revisión
+
+Para evaluación defensiva, usar registros sintéticos y registrar calidad de ingestión, alertas esperadas, falsos positivos y limitaciones. Revisar aislamiento y evitar publicar registros con datos identificables.
+
+| Area | Evidence to retain |
+| --- | --- |
+| Scope | Documented purpose and authorized access |
+| Data | Classification and handling restrictions |
+| Attribution | Source and applicable license |
+| Review | Date, reviewer, limitations and outstanding actions |
+
+The review record should contain no credentials or sensitive operational evidence. This documentation update does not validate or change operational capabilities.
