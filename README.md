@@ -1,3 +1,16 @@
+# SIEM Detection Engineering Lab
+
+## Alcance y gobernanza
+
+Laboratorio educativo aislado. Evaluar resultados de detección y documentación con datos sintéticos; no exponer servicios vulnerables.
+
+- Preservar atribuciones y licencias existentes.
+- No publicar secretos ni información sensible.
+- Registrar limitaciones y pruebas realizadas; no presentar resultados sin evidencia.
+- No se han validado capacidades operativas en esta revisión.
+
+## Documentación original
+
 # 🛡️ Laboratorio: Web Vulnerable + SIEM (ELK) + Attacker Box
 
 Entorno **100% dockerizado** para practicar la detección de ataques web mediante
